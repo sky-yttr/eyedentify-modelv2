@@ -1,0 +1,12 @@
+opencv-python
+numpy
+pyrealsense2
+mediapipe
+open-iris
+flask
+flask-cors
+flask-socketio
+python-socketio
+eventlet
+gunicorn
+bcrypt
